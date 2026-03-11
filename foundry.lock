@@ -1,0 +1,14 @@
+{
+  "lib/zktls-contracts": {
+    "tag": {
+      "name": "v0.1.0",
+      "rev": "9a21e4bfa083438d0ee3e2ad001132d27ecae4d6"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.15.0",
+      "rev": "0844d7e1fc5e60d77b68e469bff60265f236c398"
+    }
+  }
+}
